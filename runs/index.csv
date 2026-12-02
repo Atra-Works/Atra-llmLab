@@ -4,3 +4,8 @@ ja,d1-3B,formation+personal,japanese-paraphrase-D,done_dev_only,VERIFIED_LOCAL,r
 v3,d1-3B,formation+personal,japanese-paraphrase-D+state-sL,dev_gate_failed,VERIFIED_LOCAL,runs/d1-3b/v3.md,2026-10-17
 pseed1,d1-3B,formation+personal,seed1-replicate-of-mix-personal,done_dev_only,VERIFIED_LOCAL,runs/d1-3b/pseed1.md,2026-10-17
 v3seed1,d1-3B,formation+personal,seed1-replicate-of-v3,dev_gate_failed,VERIFIED_LOCAL,runs/d1-3b/v3.md,2026-10-17
+g4-compute-diagnosis,gemma-4-12b-qat,numeric-synthetic,oracle-hint-ladder+prepass,diagnosis,VERIFIED_LOCAL,runs/gemma4-12b/compute-diagnosis.md,2026-12-01
+g4-offload-methods,gemma-4-12b-qat,numeric-synthetic+jevbench,expr-offload-A/M/C,done_dev_only,VERIFIED_LOCAL,runs/gemma4-12b/offload-methods.md,2026-12-02
+g4-rft-method-c,gemma-4-12b-qat,numeric-synthetic,rejection-sampling-sft-oracle-filter,done_dev_only,VERIFIED_LOCAL,runs/gemma4-12b/rft-method-c.md,2026-12-02
+g4-thinking-budget,gemma-4-12b-qat,numeric-synthetic,thinking-64k-budget-curve,done_dev_only,VERIFIED_LOCAL,runs/gemma4-12b/thinking-budget.md,2026-12-02
+g4-adaptive,gemma-4-12b-qat,numeric-synthetic,offload+thinking-cap3k-routing,done_dev_only,VERIFIED_LOCAL,runs/gemma4-12b/adaptive.md,2026-12-02
