@@ -11,15 +11,15 @@
 | [d1-v3](d1-3b/v3.md) | 棄却（devゲート不合格） | 言い換えD＋状態データsL |
 | [d1-pseed1](d1-3b/pseed1.md) | 検証継続 | seed違い再現。seed差＞モデル間差 |
 
-## Gemma 4 12B：計算の外出し（2026-12-01〜02、合成データ）
+## Gemma 4 12B の計算の外出し（2026-12-01〜02、合成データ）
 
 | 実験 | 状態 | 内容 |
 |---|---|---|
-| [compute-diagnosis](gemma4-12b/compute-diagnosis.md) | 診断 | 弱点は計算そのもの（途中値を渡すと0.62→0.90） |
-| [offload-methods](gemma4-12b/offload-methods.md) | dev | 式を外で計算：A 0.57→0.78（形式で悪化）、C は使えれば99%正 |
-| [rft-method-c](gemma4-12b/rft-method-c.md) | dev | Cを自己出力で学習。値まで照合した教材で悪化19→6 |
-| [thinking-budget](gemma4-12b/thinking-budget.md) | dev | 推論は1.5〜3kで頭打ち（0.86〜0.89）。8k超は増えない |
-| [adaptive](gemma4-12b/adaptive.md) | dev | 外出しのみ0.79/21s、全問推論0.83/167s |
+| [数値問題でどこを間違えるか](gemma4-12b/compute-diagnosis.md) | 診断 | 途中の計算結果を渡すと 0.62 から 0.90 に上がる。弱点は計算そのもの |
+| [計算を外に出す3つの方式](gemma4-12b/offload-methods.md) | dev | 方式Aは 0.57 から 0.78。ただし JSON と Slack では悪化がある |
+| [方式Cをモデル自身の出力で学習する](gemma4-12b/rft-method-c.md) | dev | 値まで確認した教材で、悪化が 19件から6件に減った |
+| [推論の時間を増やせば解けるか](gemma4-12b/thinking-budget.md) | dev | 1,500〜3,000トークンで頭打ちになる。8k以上は効果がない |
+| [計算を外に出し、必要な時だけ推論する](gemma4-12b/adaptive.md) | dev | 計算のみで 0.79（21秒）、すべて推論で 0.83（167秒） |
 
 ## 記録規約
 
