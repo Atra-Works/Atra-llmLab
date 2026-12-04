@@ -1,51 +1,65 @@
 <p align="center">
-  <img src="assets/atra-llm-lab-white-v2.png" alt="Atra LLM Lab" width="100%">
+  <img src="assets/atra-llm-lab-white-v2.png" alt="Atra LLM Lab" width="480">
 </p>
 
-# Atra-llmLab
+<p align="center">
+  <a href="https://huggingface.co/Atra-LLMlab">Hugging Face</a> |
+  <a href="models/README.md">Models</a> |
+  <a href="runs/README.md">Research</a> |
+  <a href="docs/measurement.md">Evaluation</a>
+</p>
 
-Atraの**Formation / Personal判断**について、**Jev以上の絶対品質**と**判断品質あたりの推論コスト最小化**を検証する研究リポジトリ。
+# Atra LLM Lab
 
-本リポジトリは製品コードの所有者ではない。AtraのUX、Decision Contract、WorkStore、Validator、Approvalは[Atra-workunitOS](https://github.com/haya10hikawa-hub/Atra-workunitOS)が所有する。実験から本番への自動反映はしない。
+**How much computation does a correct decision require?**
 
-## 入口
+Atra LLM Lab studies language models for reliable, structured decision-making. Our goal is to reduce the end-to-end compute cost of a correct decision without sacrificing decision quality.
 
-| 探すもの | 場所 |
+We focus on model adaptation and inference for tasks in which an incorrect decision matters more than a fluent response.
+
+## Models
+
+| Model family | Research focus | Status |
+|---|---|---|
+| [Kinet](models/kinet/README.md) | System 1 models for efficient, evidence-grounded decisions | Research in progress |
+
+Model weights and adapters are not distributed in this repository. See each model family's documentation for its release status.
+
+## Research
+
+- **Formation:** determine whether incoming evidence represents new work, relates to existing work, or changes its state.
+- **Personal decisions:** determine whether an action is required, completed, or unresolved.
+- **Inference efficiency:** measure total computational cost per correct decision, rather than token throughput alone.
+
+### Selected research
+
+Our exploratory d1-3B adaptation experiments investigate the quality–cost trade-off in structured decisions. The records include both promising and rejected approaches.
+
+| Research record | Finding |
 |---|---|
-| モデル系列・設計思想 | [Kinet](models/kinet/README.md) |
-| 実験ID・モデル・状態から探す | [runs/index.csv](runs/index.csv) |
-| 実験の経緯・結果・未検証事項 | [runs/README.md](runs/README.md) |
-| 精度・コストの測定規約 | [docs/measurement.md](docs/measurement.md) |
-| Atraの契約と採用手順 | [docs/adoption.md](docs/adoption.md) |
-| Agentへの作業規約 | [AGENTS.md](AGENTS.md) |
+| [s85](runs/d1-3b/s85.md) | Improved decision accuracy on a synthetic evaluation; Formation latency increased. |
+| [ja / v3](runs/d1-3b/v3.md) | Language adaptation did not satisfy the decision-quality gates. |
+| [pseed1](runs/d1-3b/pseed1.md) | Seed sensitivity limits the strength of single-run comparisons. |
 
-## ディレクトリ
+These findings are documented as locally verified in the experiment records. They are not evidence of production performance or superiority over an independently evaluated Jev baseline. See the [experiment index](runs/index.csv) for verification status and the [measurement protocol](docs/measurement.md) for evaluation conditions.
 
-```text
-models/
-  kinet/README.md   モデル系列の解説
-runs/
-  index.csv        実験の検索用索引（1実験=1行）
-  d1-3b/           d1実験の経緯（s85 / ja / v3は報告ベース）
-docs/
-  measurement.md   評価・測定の不変条件
-  adoption.md      Atraへの採用境界
-```
+## Resources
 
-**必要になるまで追加しない：** 新しい共通Harness、モデルRegistry、Web UI、CI GPUジョブ、サービスAPI、Submodule。
+| Resource | Purpose |
+|---|---|
+| [Models](models/README.md) | Model families and release status |
+| [Research records](runs/README.md) | Experiments, outcomes and limitations |
+| [Evaluation protocol](docs/measurement.md) | Quality, latency and compute-cost measurement |
+| [Publication and adoption policy](docs/adoption.md) | Research release and production adoption boundaries |
+| [Repository guide](docs/repository.md) | Repository structure and operating conventions |
 
-既存ローカル実験の`adapters/`、`evaluators/`、`experiments/`、`reports/`は、実物を確認してから**相対パスを壊さず**取り込む。空ディレクトリを先回りして作らない。
+## Related projects
 
-## 現状と出典
+- [Atra WorkUnit OS](https://github.com/haya10hikawa-hub/Atra-workunitOS) — product and decision contracts.
+- [LLM GPU Tuning](https://github.com/haya10hikawa-hub/llm-gpu-tuning) — general GPU and inference optimization.
 
-初期のs85 / ja / v3記録は**2026-10-17に提供されたAgent Handoffの転記**であり、モデル・ログ・評価データはこのRepoに含まれていない。`runs/index.csv`の`verification=REPORTED_ONLY`を確認すること。数値はClaude生成の合成データに対するもの。Jevに対する直接優位や実務性能の証明ではない。
+## License
 
-## 関連リポジトリ
+See [LICENSE](LICENSE) for repository licensing. Third-party models, datasets and derived artifacts retain their applicable terms. Research publication and production adoption are separate decisions; see our [policy](docs/adoption.md).
 
-- [Atra-workunitOS](https://github.com/haya10hikawa-hub/Atra-workunitOS) — 製品・契約・実装。初期の参照main: [`0c8aedc`](https://github.com/haya10hikawa-hub/Atra-workunitOS/commit/0c8aedc49b2ff8249ec127783229424156c81b14)（2026-10-17確認）。実験ごとに必ず使用SHAを別途固定する。
-- [llm-gpu-tuning](https://github.com/haya10hikawa-hub/llm-gpu-tuning) — 汎用GPU/LLM高速化と測定規約。本RepoはAtra固有の品質・コストを扱い、汎用GPU改善はここで重複管理しない。
-
-## 研究から採用まで
-
-仮説を記録 → 対照を含む再現可能な実験 → 品質・コスト測定 → 棄却または採用候補化 → PM判断 → Atra側の独立PR。**合格しない研究結果を本番に流さない。**
-
+For questions or feedback about public research, use [GitHub Issues](https://github.com/haya10hikawa-hub/Atra-llmLab/issues).
