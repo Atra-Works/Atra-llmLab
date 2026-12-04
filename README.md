@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/haya10hikawa-hub/Atra-llmLab/f390a7ea778e8c7f2c18440e326571b27c39793e/assets/kinet-white.png" alt="Kinet — System 1 Model Family" width="100%">
+  <img src="assets/atra-llm-lab-white.png" alt="Atra LLM Lab" width="100%">
 </p>
 
 # Atra-llmLab
@@ -12,6 +12,7 @@ Atraの**Formation / Personal判断**について、**Jev以上の絶対品質**
 
 | 探すもの | 場所 |
 |---|---|
+| モデル系列・設計思想 | [Kinet](models/kinet/README.md) |
 | 実験ID・モデル・状態から探す | [runs/index.csv](runs/index.csv) |
 | 実験の経緯・結果・未検証事項 | [runs/README.md](runs/README.md) |
 | 精度・コストの測定規約 | [docs/measurement.md](docs/measurement.md) |
@@ -21,6 +22,8 @@ Atraの**Formation / Personal判断**について、**Jev以上の絶対品質**
 ## ディレクトリ
 
 ```text
+models/
+  kinet/README.md   モデル系列の解説
 runs/
   index.csv        実験の検索用索引（1実験=1行）
   d1-3b/           d1実験の経緯（s85 / ja / v3は報告ベース）
