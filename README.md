@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/kinet-white.png" alt="Kinet — System 1 Model Family" width="100%">
+</p>
+
 # Atra-llmLab
 
 Atraの**Formation / Personal判断**について、**Jev以上の絶対品質**と**判断品質あたりの推論コスト最小化**を検証する研究リポジトリ。
