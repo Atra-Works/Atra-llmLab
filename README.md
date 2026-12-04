@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/atra-llm-lab-white.png" alt="Atra LLM Lab" width="100%">
+  <img src="assets/atra-llm-lab-white-v2.png" alt="Atra LLM Lab" width="100%">
 </p>
 
 # Atra-llmLab
