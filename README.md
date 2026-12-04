@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/kinet-white.png" alt="Kinet — System 1 Model Family" width="100%">
+  <img src="https://raw.githubusercontent.com/haya10hikawa-hub/Atra-llmLab/f390a7ea778e8c7f2c18440e326571b27c39793e/assets/kinet-white.png" alt="Kinet — System 1 Model Family" width="100%">
 </p>
 
 # Atra-llmLab
