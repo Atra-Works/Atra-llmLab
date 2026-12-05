@@ -1,0 +1,52 @@
+{
+ "n": 197,
+ "note": "first 3 requests discarded as warm-up",
+ "prompt_tokens": {
+  "p50": 228,
+  "p95": 897,
+  "max": 1244,
+  "mean": 337.3756
+ },
+ "prefill_ms": {
+  "p50": 98.837,
+  "p95": 369.667,
+  "max": 505.497,
+  "mean": 144.1152
+ },
+ "decode_1tok_ms": {
+  "p50": 0.001,
+  "p95": 0.001,
+  "max": 0.001,
+  "mean": 0.001
+ },
+ "server_total_ms": {
+  "p50": 98.838,
+  "p95": 369.668,
+  "max": 505.498,
+  "mean": 144.1162
+ },
+ "http_call_s": {
+  "p50": 0.1762,
+  "p95": 0.4721,
+  "max": 0.5902,
+  "mean": 0.2108
+ },
+ "client_prep_s(template+tokenize calls)": {
+  "p50": 0.001,
+  "p95": 0.0012,
+  "max": 0.0027,
+  "mean": 0.001
+ },
+ "prefill_us_per_token": {
+  "p50": 433.2568,
+  "p95": 679.0,
+  "max": 765.7722,
+  "mean": 470.4291
+ },
+ "overhead_ms(call - server)": {
+  "p50": 47.2025,
+  "p95": 180.5529,
+  "max": 232.3991,
+  "mean": 66.6458
+ }
+}

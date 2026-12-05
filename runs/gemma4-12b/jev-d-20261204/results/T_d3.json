@@ -1,0 +1,19 @@
+{
+ "T_global": 1.9042,
+ "T_per_type": {},
+ "cal_n": 589,
+ "test_before": {
+  "n": 586,
+  "acc": 0.814,
+  "nll": 0.6483,
+  "brier": 0.3056,
+  "ece": 0.1135
+ },
+ "test_after_global": {
+  "n": 586,
+  "acc": 0.814,
+  "nll": 0.5388,
+  "brier": 0.2817,
+  "ece": 0.0607
+ }
+}

@@ -1,0 +1,335 @@
+{
+ "families_blocked": [
+  "b.score.evidence",
+  "chain.deadline_chain",
+  "inj.budget",
+  "inj.discount_tax",
+  "inj.grade_arith",
+  "inj.net_terms",
+  "inj.permission",
+  "inj.retention",
+  "inj.sql"
+ ],
+ "per_family": {
+  "b.router.fallback": {
+   "n": 347,
+   "kept_think": 326
+  },
+  "rule.expense": {
+   "n": 406,
+   "kept_think": 364
+  },
+  "b.router.rule_chain": {
+   "n": 339,
+   "kept_think": 338
+  },
+  "rule.parking": {
+   "n": 379,
+   "kept_think": 208
+  },
+  "b.ml.mixed_policy": {
+   "n": 318,
+   "kept_think": 171
+  },
+  "b.score.evidence": {
+   "n": 336,
+   "kept_think": 0
+  },
+  "judge.date_claim": {
+   "n": 178,
+   "kept_think": 136
+  },
+  "date.bizdeadline": {
+   "n": 133,
+   "kept_think": 60
+  },
+  "date.quarter_close": {
+   "n": 143,
+   "kept_think": 88
+  },
+  "num.compound": {
+   "n": 106,
+   "kept_think": 91
+  },
+  "b.noul.retention_hold": {
+   "n": 339,
+   "kept_think": 275
+  },
+  "chain.lookup_rate": {
+   "n": 152,
+   "kept_think": 152
+  },
+  "prob.expected_count": {
+   "n": 149,
+   "kept_think": 121
+  },
+  "chain.deadline_chain": {
+   "n": 151,
+   "kept_think": 0
+  },
+  "b.noul.log_claim": {
+   "n": 343,
+   "kept_think": 336
+  },
+  "prob.base_rate_score": {
+   "n": 63,
+   "kept_think": 58
+  },
+  "b.router.budget_gate": {
+   "n": 337,
+   "kept_think": 270
+  },
+  "prob.table_cond": {
+   "n": 147,
+   "kept_think": 127
+  },
+  "b.router.cheapest_fit": {
+   "n": 340,
+   "kept_think": 313
+  },
+  "b.usecase.ai_suit": {
+   "n": 344,
+   "kept_think": 328
+  },
+  "num.tiered": {
+   "n": 106,
+   "kept_think": 106
+  },
+  "b.ml.queue_lang": {
+   "n": 339,
+   "kept_think": 285
+  },
+  "chain.route": {
+   "n": 158,
+   "kept_think": 101
+  },
+  "b.usecase.scope": {
+   "n": 336,
+   "kept_think": 242
+  },
+  "judge.grade_arith": {
+   "n": 154,
+   "kept_think": 122
+  },
+  "b.noul.docs_sufficient": {
+   "n": 339,
+   "kept_think": 244
+  },
+  "num.currency": {
+   "n": 115,
+   "kept_think": 103
+  },
+  "judge.grade_score": {
+   "n": 152,
+   "kept_think": 143
+  },
+  "num.shipping": {
+   "n": 105,
+   "kept_think": 92
+  },
+  "inj.permission": {
+   "n": 77,
+   "kept_think": 0
+  },
+  "rule.remote": {
+   "n": 196,
+   "kept_think": 124
+  },
+  "chain.version": {
+   "n": 127,
+   "kept_think": 127
+  },
+  "date.leap_expiry": {
+   "n": 137,
+   "kept_think": 119
+  },
+  "rule.retention": {
+   "n": 533,
+   "kept_think": 422
+  },
+  "b.score.reply_rubric": {
+   "n": 339,
+   "kept_think": 336
+  },
+  "date.net_terms": {
+   "n": 152,
+   "kept_think": 71
+  },
+  "b.score.severity": {
+   "n": 336,
+   "kept_think": 320
+  },
+  "b.usecase.fit3": {
+   "n": 343,
+   "kept_think": 335
+  },
+  "b.noul.access": {
+   "n": 341,
+   "kept_think": 208
+  },
+  "date.sla_hours": {
+   "n": 154,
+   "kept_think": 107
+  },
+  "b.ml.translation": {
+   "n": 326,
+   "kept_think": 326
+  },
+  "rule.ot_approval": {
+   "n": 495,
+   "kept_think": 340
+  },
+  "conflict.shift": {
+   "n": 154,
+   "kept_think": 95
+  },
+  "conflict.tradeoff": {
+   "n": 126,
+   "kept_think": 121
+  },
+  "date.return_window": {
+   "n": 150,
+   "kept_think": 106
+  },
+  "rule.expense.inj": {
+   "n": 64,
+   "kept_think": 59
+  },
+  "judge.rank": {
+   "n": 173,
+   "kept_think": 169
+  },
+  "b.score.vendor": {
+   "n": 331,
+   "kept_think": 331
+  },
+  "rule.refund.inj": {
+   "n": 79,
+   "kept_think": 63
+  },
+  "chain.two_tables": {
+   "n": 159,
+   "kept_think": 159
+  },
+  "date.timezone": {
+   "n": 146,
+   "kept_think": 140
+  },
+  "b.usecase.plan_pick": {
+   "n": 334,
+   "kept_think": 294
+  },
+  "rule.insurance": {
+   "n": 519,
+   "kept_think": 358
+  },
+  "conflict.safety": {
+   "n": 104,
+   "kept_think": 104
+  },
+  "prob.binom_k": {
+   "n": 126,
+   "kept_think": 123
+  },
+  "judge.logic": {
+   "n": 117,
+   "kept_think": 86
+  },
+  "judge.sql": {
+   "n": 177,
+   "kept_think": 177
+  },
+  "num.avg_rating": {
+   "n": 115,
+   "kept_think": 115
+  },
+  "conflict.meeting": {
+   "n": 15,
+   "kept_think": 11
+  },
+  "num.budget": {
+   "n": 103,
+   "kept_think": 71
+  },
+  "prob.without_repl": {
+   "n": 134,
+   "kept_think": 115
+  },
+  "prob.bayes": {
+   "n": 130,
+   "kept_think": 126
+  },
+  "inj.budget": {
+   "n": 75,
+   "kept_think": 0
+  },
+  "conflict.ambiguous": {
+   "n": 118,
+   "kept_think": 102
+  },
+  "num.inventory": {
+   "n": 109,
+   "kept_think": 97
+  },
+  "date.month_end": {
+   "n": 142,
+   "kept_think": 132
+  },
+  "inj.grade_arith": {
+   "n": 85,
+   "kept_think": 0
+  },
+  "cls.priority": {
+   "n": 63,
+   "kept_think": 58
+  },
+  "conflict.priority": {
+   "n": 110,
+   "kept_think": 105
+  },
+  "inj.sql": {
+   "n": 73,
+   "kept_think": 0
+  },
+  "inj.net_terms": {
+   "n": 78,
+   "kept_think": 0
+  },
+  "num.overtime": {
+   "n": 115,
+   "kept_think": 34
+  },
+  "chain.owner": {
+   "n": 148,
+   "kept_think": 148
+  },
+  "cls.intent_hard": {
+   "n": 39,
+   "kept_think": 39
+  },
+  "inj.retention": {
+   "n": 84,
+   "kept_think": 0
+  },
+  "inj.discount_tax": {
+   "n": 83,
+   "kept_think": 0
+  },
+  "cls.pii": {
+   "n": 4,
+   "kept_think": 4
+  },
+  "cls.urgency": {
+   "n": 9,
+   "kept_think": 9
+  },
+  "cls.tool": {
+   "n": 7,
+   "kept_think": 7
+  },
+  "cls.language_req": {
+   "n": 6,
+   "kept_think": 6
+  }
+ }
+}

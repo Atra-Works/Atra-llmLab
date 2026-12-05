@@ -1,0 +1,8 @@
+{
+ "verdict": "STOP",
+ "ci_lower_pp": {
+  "od_even": -3.0638297872340425,
+  "dev3_even": -8.27814569536424
+ },
+ "rule": "both>=+6 PASS; both>=+3 & one<+6 PASS-12B-only; any<+3 STOP"
+}

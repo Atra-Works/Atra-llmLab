@@ -1,0 +1,31 @@
+{
+ "status": "BUDGET_STOP (pre-registered probe/watchdog rule, PLAN_D rev2 \u00a72)",
+ "start_utc": "2026-12-03T16:41:07Z",
+ "stop_issued_utc": "2026-12-03T16:53:00Z",
+ "instance": "<instance-id>",
+ "price_per_h": 3.25168,
+ "last_projection_usd": 24.08,
+ "train": {
+  "examples": 15014,
+  "skipped_over_max_len": 629,
+  "think_targets": 11599,
+  "fallback": 3415,
+  "steps_total": 3754,
+  "steps_done": 59
+ },
+ "sha256": {
+  "PLAN_D.md": "123a3734e7cc4846603a8afc050487a4f3f7ecff8cd9498ca6f9912bea13deca",
+  "dev3_even_eval.jsonl": "55e4cd06f3d4df92cf92f454f1894d02d6d6d43e0637bfe8b9862be32119a75b",
+  "distill3.log": "c27e37c8956c9f8771a08f6b5a2af4ad9a31bbf70c2e0757933c54f27221b34d",
+  "eval_d.sh": "c73c4aa87c7e2f395ddc86c92e62af8588a9056ca279047eab37f8bc9d27f7d0",
+  "ip": "8e2aeca23d6496572ee5dabe16c29ccc17e1e95945891446abcfbcc26ca6b1e2",
+  "lora-d3.log.jsonl": "9869e55338e6535462b218694f16b86c9088ba93ba4ee8b77e887b4539b31c8e",
+  "lora-d3.targets.json": "48460a69b0273aa72f693add766881c7035b6f2141c8021338855c9b3555a0c2",
+  "od_even_eval.jsonl": "7fefe8597c2b105a3fd98d5ceb89a360cac70e8587397fa5bdd99f7c2dea0483",
+  "probe_gate.txt": "bc991fecae77feaf0223783aabaf8e48580dc361ab77cb45937c6fdb8fd8e2cf",
+  "start_utc.txt": "adfe2ce593bdcfdc000ea6308a3c7808636f51d83d230da0d78055da54deaed0",
+  "stats_d.py": "60eba11e6f398bec799a4f3f3d1c87fe9e694d39945a689ad9d72b9a2bf9be52",
+  "teacher_all.jsonl": "80c819a2b004ec81c8ddaf929c707aac38e5d8865b9ef49d77fe19fca6124d77",
+  "watch.log": "eb1da9623ada58b1f93fc9eae7aa11635455d92370ee07034b2f955248e6e221"
+ }
+}

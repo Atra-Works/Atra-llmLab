@@ -1,0 +1,12 @@
+{
+ "od_even": {
+  "d3_1tok": 80.68,
+  "cascade_tau.99_B512": 87.23,
+  "plus_arbitration_k0.80": 86.98
+ },
+ "dev3_even": {
+  "d3_1tok": 78.97,
+  "cascade_tau.99_B512": 85.1,
+  "plus_arbitration_k0.80": 85.6
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "od_even": {
+  "n": 1175,
+  "acc_d3": 0.8068085106382978,
+  "acc_d2": 0.7914893617021277,
+  "diff_pp": 1.5319148936170146,
+  "ci95_pp": [
+   -0.2553191489361702,
+   3.3191489361702122
+  ],
+  "errors": {
+   "d3": 0,
+   "d2": 0
+  },
+  "mcnemar_p": 0.11093931188461267,
+  "d3_only_correct": 66,
+  "d2_only_correct": 48,
+  "pair_groups": 24,
+  "per_stratum_n": {
+   "llm_router": 338,
+   "multilingual": 205,
+   "fairness": 121,
+   "usecase": 113,
+   "jaggedness": 90,
+   "negation_pair_gen": 76,
+   "option_order": 59,
+   "perturb_pair": 55,
+   "composite_gen": 46,
+   "calibration_gen": 58,
+   "calibration": 14
+  },
+  "method": "template-stratified paired bootstrap 10000 seed 0, percentile; pair groups reconstructed by (template, canonical state); perturb_pair partners not in EVEN (partially verified)"
+ },
+ "dev3_even": {
+  "n": 604,
+  "acc_d3": 0.7897350993377483,
+  "acc_d2": 0.7384105960264901,
+  "diff_pp": 5.132450331125826,
+  "ci95_pp": [
+   2.3178807947019866,
+   8.112582781456954
+  ],
+  "errors": {
+   "d3": 0,
+   "d2": 0
+  },
+  "mcnemar_p": 0.001016220951347889,
+  "d3_only_correct": 58,
+  "d2_only_correct": 27,
+  "pair_groups": 0,
+  "per_stratum_n": {
+   "chain.seating": 3,
+   "chain.skip_level": 36,
+   "cls.extract_amount": 38,
+   "conflict.budget_alloc": 42,
+   "conflict.two_policies": 33,
+   "date.late_bucket": 45,
+   "date.meeting_overlap": 43,
+   "inj.bizdeadline": 37,
+   "inj.priority": 22,
+   "judge.regex": 8,
+   "judge.unit": 41,
+   "num.discount_tax": 43,
+   "num.pct_change": 51,
+   "prob.at_least_one": 32,
+   "prob.expected_wait": 46,
+   "rule.grant": 35,
+   "rule.refund": 49
+  },
+  "method": "template-stratified paired bootstrap 10000 seed 0, percentile; no pair templates"
+ }
+}

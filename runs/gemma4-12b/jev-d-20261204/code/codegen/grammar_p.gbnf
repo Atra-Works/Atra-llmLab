@@ -1,0 +1,25 @@
+# Format P (PLAN_CODE rev 3): a free one-line plan (<= 150 chars, room to plan), then 1-6 restricted-Python assignments,
+# then the reported facts.  "PLAN: none" alone = decline (serving falls back to the stage-1 answer).
+root    ::= "PLAN: none" | "PLAN: " plan "\n" stmt{1,6} facts
+plan    ::= [^\n]{0,150}
+stmt    ::= name " = " expr "\n"
+facts   ::= "FACTS: " name (", " name){0,5}
+name    ::= [a-z_] [a-z0-9_]{0,30}
+
+expr    ::= orx (" if " orx " else " expr)?
+orx     ::= andx (" or " andx)*
+andx    ::= notx (" and " notx)*
+notx    ::= "not " notx | cmp
+cmp     ::= arith (ws cop ws arith)*
+cop     ::= "<=" | ">=" | "==" | "!=" | "<" | ">"
+arith   ::= term (ws [+-] ws term)*
+term    ::= unary (ws mop ws unary)*
+mop     ::= "*" | "//" | "/" | "%"
+unary   ::= "-" unary | power
+power   ::= atom (ws "**" ws unary)?
+atom    ::= num | name | call | "(" expr ")" | "[" (expr (", " expr)*)? "]"
+call    ::= fname "(" expr (", " expr)* ")" | "minutes(\"" hhmm "\")"
+fname   ::= "round" | "abs" | "min" | "max" | "sum" | "len" | "sorted" | "days_between" | "add_days" | "date" | "pct" | "hhmm"
+hhmm    ::= [0-9] [0-9]? ":" [0-5] [0-9]
+num     ::= [0-9]{1,12} ("." [0-9]{1,8})?
+ws      ::= " "?
